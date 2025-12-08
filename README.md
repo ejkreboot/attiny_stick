@@ -1,5 +1,5 @@
 # KorTech USB-C ATtiny Programmer
-
+cole67/attiny_stick
 **NOTE:** This is version 0.1, and DOES NOT WORK due to some misunderstandings on my part about the reset pin. Version 0.2 coming in a few days.
 
 A compact, USB-C–powered programming tool for ATtiny microcontrollers. Designed to be tiny, reliable, and easy to assemble (via JLCPCB), this board hosts an ATmega32U4 running ArduinoISP firmware and provides a zero-fuss way to flash ATtiny chips.
